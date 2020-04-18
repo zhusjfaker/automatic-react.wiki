@@ -13,3 +13,4 @@ Development mode similar to Vue | Vue composition | vuex
 ## 重要装饰器
 
 - automatic-react -> 将react setState 作为render的操作移除，转而直接修改 proxystate上的属性直接触发渲染。
+- decorator [@ProxyState && @ProxyComponent](https://github.com/zhusjfaker/React-Reactive-Proxy-State/wiki/ProxyState-&&-ProxyComponent)
