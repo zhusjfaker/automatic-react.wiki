@@ -2,21 +2,21 @@
 
 - @ProxyComponent
 
-```
+<p>
 The reactclasscomponent decorated by the @ proxycomponent decorator will automatically check whether there are proxy members on @ proxystate on all class members
 
 At the same time, after constructing the common react constructor method, all class members with the same name will be assigned to react state. Use as raw value. Class members
 
 The proxy object will be converted to the proxy object, and the assignment of the proxy object will trigger the rendering of the assignment of the member with the same name on the corresponding state.
-```
+</p>
 
 - @ProxyState
 
-```
+<p>
 The reactclasscomponentproperties decorated by the '@ proxystate' decorator will automatically change to {key: string, isproxy: Boolean} object
 
 On the '$$renderstate' key of metadata of the prototype of the class. Form an array of the object. In this way, the array is batched when the proxy constructor is used.
-```
+</p>
 
 
 ## Counter example
@@ -85,18 +85,18 @@ export const ProxyCounterChild: React.FC<{ proxyprop: IProxyState }> = (
 
 - @ProxyComponent
 
-```
+<p>
 被‘@ProxyComponent’装饰器修饰过的 ReactClassComponent 将会自动检查所有的类成员上是否有 ‘@ProxyState’ 上的代理成员
 同时 在构造完普通的React Constructor 方法后，会将所有 同名类成员赋值给 React State 上。作为原始值来去使用。 而类成员则
 会转化为Proxy的代理对象，对代理对象的赋值则会去触发对应State上 同名成员的赋值渲染。
-```
+</p>
 
 - @ProxyState
 
-```
+<p>
 被 ‘@ProxyState’ 装饰器修饰过的 ReactClassComponentProperties 会自动转为 {key: string, isproxy:boolean} 的对象存在
 该Class 的 prototype 的 metadata 的 ‘$$renderstate’ key 上。形成一个该对象的数组。从而在代理构造函数时，对该数组做批处理。
-```
+</p>
 
 ## 计数器 Demo
 
