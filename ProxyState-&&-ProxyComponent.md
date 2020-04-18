@@ -1,8 +1,6 @@
-# ProxyState && ProxyComponen
-
 ## introduction
 
-@ProxyComponent
+- @ProxyComponent
 
 ```
 The reactclasscomponent decorated by the @ proxycomponent decorator will automatically check whether there are proxy members on @ proxystate on all class members
@@ -25,7 +23,7 @@ On the '$$renderstate' key of metadata of the prototype of the class. Form an ar
 
 ```typescript
 import React from "react";
-import { ProxyComponent } from "../../util/index";
+import { ProxyComponent } from "automatic-react";
 
 type IProxyState = {
   count: number;
@@ -104,7 +102,7 @@ export const ProxyCounterChild: React.FC<{ proxyprop: IProxyState }> = (
 
 ```typescript
 import React from "react";
-import { ProxyComponent } from "../../util/index";
+import { ProxyComponent } from "automatic-react";
 
 type IProxyState = {
   count: number;
