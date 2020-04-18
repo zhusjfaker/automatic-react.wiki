@@ -1,7 +1,7 @@
 ## introduction
-```
+<p>
 Instead of using usestate in react hooks, instead of returning [object setobject], it is changed to a proxy object. The modification of the proxy object will trigger the rendering update of function components
-```
+</p>
 
 ## Counter example
 
@@ -35,9 +35,9 @@ export const ProxyCounter: React.FC<any> = _props => {
 ```
 
 ## 简介
-```
+<p>
 在ReactHooks 中替代 useState 来使用，不再返回 [object setobject] 而是改为 代理对象， 对代理对象的修改则会触发 函数组件的渲染更新
-```
+</p>
 
 ```typescript
 import React, { useEffect } from 'react'
