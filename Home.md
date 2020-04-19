@@ -90,4 +90,19 @@ export class ProxyCounter extends React.Component<
 }
 ```
 
+## ContactInformation
+* Email 439453290@qq.com
+* Email zhushijie.jayson@bytedance.com
+
+## WorkTogether
+<p>
+The development of the project is relatively fast, and there may be many areas to be refined. If you like Vue, but at the same time you have to write react. If you like this' lightweight 'solution, you can contact me to improve' automatic react '. Contact address please see the email address in "contact information" above
+</p>
+<p>
+项目开发的比较快，可能还有很多的地方需要细化。如果喜欢Vue，但同时又必须要写React的小伙伴，喜欢这个比较‘轻量级’的解决方案，可以联系我，共同把 ‘automatic-react’ 进行完善。联系地址请看上方的‘联系方式’中的邮箱地址
+</p>
+
+
+
+
 
