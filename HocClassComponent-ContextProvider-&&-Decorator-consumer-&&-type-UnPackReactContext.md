@@ -1,4 +1,3 @@
-# HocClassComponent ContextProvider && Decorator consumer && type UnPackReactContext
 
 ## introduction
 
