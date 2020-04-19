@@ -12,7 +12,9 @@ Development mode similar to Vue | Vue composition | vuex
 
 ## Export Member（导出成员）
 
-- automatic-react -> 将react setState 作为render的操作移除，转而直接修改 proxystate上的属性直接触发渲染。
+- automatic-react -> 
+Remove react setstate as the render operation, and directly modify the properties on proxystate to trigger rendering directly
+(将react setState 作为render的操作移除，转而直接修改 proxystate上的属性直接触发渲染。)
 
 - [decorator @ProxyState && @ProxyComponent](https://github.com/zhusjfaker/React-Reactive-Proxy-State/wiki/ProxyState-&&-ProxyComponent)
 - [function rxhook](https://github.com/zhusjfaker/automatic-react/wiki/function-rxhook) 
@@ -85,6 +87,57 @@ export class ProxyCounter extends React.Component<
           add count{" "}
         </button>
         <ProxyCounterChild proxyprop={this.proxystate} />
+      </div>
+    );
+  }
+}
+```
+
+```typescript
+import React from "react";
+import {
+  consumer,
+  UnPackReactContext,
+  ReactiveProvider,
+} from "automatic-react";
+
+export const context = React.createContext({ proxystate: { count: 0 } });
+
+type IProxyState = {
+  count: number;
+};
+
+export class Demo extends React.Component<{}, { proxystate: IProxyState }> {
+  state = {
+    proxystate: {
+      count: 1,
+    },
+  };
+
+  render() {
+    return (
+      <ReactiveProvider context={context} initialidata={this.state}>
+        <ReactiveCounter />
+      </ReactiveProvider>
+    );
+  }
+}
+
+@consumer(context)
+export class ReactiveCounter extends React.Component<
+  UnPackReactContext<typeof context>
+> {
+  render() {
+    return (
+      <div>
+        <div>{this.props.proxystate!.count}</div>
+        <button
+          onClick={() => {
+            this.props.proxystate!.count = this.props.proxystate!.count + 1;
+          }}
+        >
+          add count
+        </button>
       </div>
     );
   }
